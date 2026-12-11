@@ -1,0 +1,20 @@
+[package]
+name = "sleeper-league"
+version = "0.1.0"
+description = "Sleeper dynasty league data and Max PF race tracker"
+authors = ["Daniel Midyett"]
+license = ""
+edition = "2021"
+rust-version = "1.88"
+
+[lib]
+name = "sleeper_league_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

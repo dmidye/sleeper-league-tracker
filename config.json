@@ -1,0 +1,8 @@
+{
+  "league_id": "YOUR_SLEEPER_LEAGUE_ID",
+  "my_roster_id": 1,
+  "race_roster_ids": [
+    1
+  ],
+  "timezone": "America/Chicago"
+}
